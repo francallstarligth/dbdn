@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-08T00:03:42",
+  "created_at": "2026-12-08T00:21:20",
   "description": "Traduccion al espanol de Eclipse (com.eclipse.android)",
-  "download_url": "https://github.com/francallstarligth/dbdn/releases/download/eclipse-es-641/patches-0.20.638.mpp",
+  "download_url": "https://github.com/francallstarligth/dbdn/releases/download/eclipse-es-642/patches-0.20.640.mpp",
   "signature_download_url": "",
-  "version": "0.20.638"
+  "version": "0.20.640"
 }
