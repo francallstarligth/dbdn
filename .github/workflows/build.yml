@@ -47,8 +47,8 @@ jobs:
         run: |
           FILE=$(ls proj/patches/build/libs/*.mpp | grep -v -e sources -e javadoc | head -n1)
           gh release create "eclipse-es-${{ github.run_number }}" "$FILE" \
-            --title "Eclipse ES patch #${{ github.run_number }}" \
-            --notes "Parche de traduccion al espanol para Eclipse 0.6.47"
+            --title "Eclipse ES $(find . -name "patches-*.mpp" | head -1 | sed "s/.*patches-//;s/.mpp$//")" \
+            --notes "Parche de traduccion al espanol para Eclipse 0.6.76"
 
       - name: Publicar patches-bundle.json (para anadir la fuente por enlace)
         env:
