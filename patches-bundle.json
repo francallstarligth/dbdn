@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-17T12:38:17",
+  "created_at": "2026-12-18T23:04:46",
   "description": "Traduccion al espanol de Eclipse (com.eclipse.android)",
-  "download_url": "https://github.com/francallstarligth/dbdn/releases/download/eclipse-es-735/patches-0.20.781.mpp",
+  "download_url": "https://github.com/francallstarligth/dbdn/releases/download/eclipse-es-736/patches-0.20.787.mpp",
   "signature_download_url": "",
-  "version": "0.20.781"
+  "version": "0.20.787"
 }
