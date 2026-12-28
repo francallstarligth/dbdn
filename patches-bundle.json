@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-28T21:55:13",
+  "created_at": "2026-12-28T22:08:09",
   "description": "Traduccion al espanol de Eclipse (com.eclipse.android)",
-  "download_url": "https://github.com/francallstarligth/dbdn/releases/download/eclipse-es-789/patches-0.20.820.mpp",
+  "download_url": "https://github.com/francallstarligth/dbdn/releases/download/eclipse-es-790/patches-0.20.820.mpp",
   "signature_download_url": "",
   "version": "0.20.820"
 }
